@@ -1,1 +1,2 @@
 This is my first GIT assignment
+Addding new changes for checkout assignment.
