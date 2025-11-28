@@ -3,3 +3,5 @@ Addding new changes for checkout assignment.
 Adding new changes for checkout assignment
 Adding new changes for checkout assignment.
 Changes from chapter-two branch
+Line for stash 3
+Line for stash 1
